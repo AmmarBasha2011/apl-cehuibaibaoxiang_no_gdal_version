@@ -1,20 +1,20 @@
 {
-  "name": "cehuibaibaoxiang_no_gdal_version",
-  "package": "cehuibaibaoxiang_no_gdal_version",
-  "version": "1.0.0",
-  "title": "مكتبة cehuibaibaoxiang_no_gdal_version — مكتبة cehuibaibaoxiang للغة APL للغة APL",
-  "description": "مكتبة cehuibaibaoxiang للغة APL. كلمات عربية للغة APL تلف حزمة cehuibaibaoxiang.",
-  "entry": "cehuibaibaoxiang_no_gdal_version_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "cehuibaibaoxiang_no_gdal_version"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "cehuibaibaoxiang_no_gdal_version"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-cehuibaibaoxiang_no_gdal_version"
+ "name": "cehuibaibaoxiang_no_gdal_version",
+ "package": "cehuibaibaoxiang_no_gdal_version",
+ "version": "1.0.0",
+ "title": "مكتبة cehuibaibaoxiang_no_gdal_version للغة APL",
+ "description": "مكتبة cehuibaibaoxiang للغة APL. كلمات عربية للغة APL تلف حزمة cehuibaibaoxiang.",
+ "entry": "cehuibaibaoxiang_no_gdal_version_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "cehuibaibaoxiang_no_gdal_version"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "cehuibaibaoxiang_no_gdal_version"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-cehuibaibaoxiang_no_gdal_version"
 }
